@@ -9,3 +9,10 @@
 
 **Public Data Sources**
 * [Alaska Satellite Facility (NASA)](https://www.asf.alaska.edu/asf-tutorials/tutorial-overview/)
+
+**User/Stakeholder Research**
+* [User Research Plan]
+* [Real Estate Developers]
+* [Academic Researchers & Experts]
+* [Residents]
+* [Government Officials]
