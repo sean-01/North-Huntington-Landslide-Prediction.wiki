@@ -9,6 +9,7 @@
 
 **Public Data Sources**
 * [Alaska Satellite Facility (NASA)](https://www.asf.alaska.edu/asf-tutorials/tutorial-overview/)
+* [Public GIS Data](https://github.com/seanhoov/North-Huntington-Landslide-Prediction/wiki/GIS-Data-Sources)
 
 **User/Stakeholder Research**
 * [User Research Plan](https://github.com/seanhoov/North-Huntington-Landslide-Prediction/wiki/User-Research-Plan)
