@@ -1,4 +1,4 @@
-Welcome to the North-Huntington-Landslide-Prediction wiki!
+**Welcome to the North-Huntington-Landslide-Prediction wiki!**
 
 This section stores resources for learning about:
 * The nature and historical context of landslides
