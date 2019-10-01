@@ -1,5 +1,5 @@
 
-The team interviewed a real estate developer with extensive experience building in the greater Pittsburgh area. Highlights from the interview follow:
+**The project team interviewed a real estate developer with extensive experience building in the greater Pittsburgh area. Highlights from the interview follow:**
 
 * (Some) Developers see considerable risk in building where steep slopes exist. To address this, they may hire 2 or even 3 engineering firms to conduct site assessments prior to building.
 * Grey clays (same type as modeling clay for art) are very slide prone and have resulted in extremely expensive site damages for local developers
