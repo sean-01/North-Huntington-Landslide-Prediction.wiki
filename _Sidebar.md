@@ -13,7 +13,7 @@
 
 **User/Stakeholder Research**
 * [User Research Plan](https://github.com/seanhoov/North-Huntington-Landslide-Prediction/wiki/User-Research-Plan)
-* [Real Estate Developers]
+* [Real Estate Developers](https://github.com/seanhoov/North-Huntington-Landslide-Prediction/wiki/Persona-2:-The-Developer)
 * [Academic Researchers & Experts]
 * [Residents]
 * [Government Officials]
